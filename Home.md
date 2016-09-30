@@ -1,3 +1,3 @@
-Welcome to the HelloWorld wiki!
+# HelloWorld wiki
 
 [[Filformat]]
